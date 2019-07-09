@@ -1,0 +1,1 @@
+We will try to write down some hacks, source links which will make life easy for beginner
